@@ -8,6 +8,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_PoliTest/Scenes/Menu.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/_PoliTest/Scenes/DirectCostingScene.unity
+    guid: 95243439aa8bf8e40a22f627988b9f2b
+  - enabled: 1
+    path: Assets/_PoliTest/Scenes/SumOfVariablesScene.unity
+    guid: 44b111711f392784982f30be54f8dea1
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
